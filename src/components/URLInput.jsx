@@ -12,7 +12,7 @@ const URLInput = ({ onSubmit }) => {
   };
 
   return (
-    <div className="border border-gray-300 p-4 rounded">
+    <div className="p-4 rounded">
       <h2 className="text-lg font-bold mb-2">Enter a URL</h2>
       <form onSubmit={handleSubmit}>
         <input

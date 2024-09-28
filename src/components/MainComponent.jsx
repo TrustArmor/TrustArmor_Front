@@ -15,16 +15,15 @@ const MainComponent = () => {
   };
 
   return (
-    <div className="flex space-x-4 p-6">
+    <div id="Uploading" className="flex space-x-4 p-6">
       {/* Left Side - Photo Upload */}
-      <div className="w-1/2 h-64">
+      <div className="flex-1 border border-black p-4 h-64 flex flex-col items-center justify-between">
         <PhotoUpload onUpload={handleImageUpload} />
         {uploadedImage && <img src={uploadedImage} alt="Uploaded" className="mt-4" />}
       </div>
-      
 
       {/* Right Side - URL Input */}
-      <div className="w-1/2 h-64">
+      <div className="flex-1 border border-black p-4 h-64 flex flex-col items-center justify-between">
         <URLInput onSubmit={handleUrlSubmit} />
         {submittedUrl && <p className="mt-4">Submitted URL: {submittedUrl}</p>}
       </div>

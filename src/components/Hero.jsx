@@ -2,7 +2,7 @@ import React from 'react';
 
 const Hero = () => {
   return (
-    <section className="text-center p-10 bg-dark text-white">
+    <section id="Introduction" className="text-center p-10 bg-dark text-white">
       {/* Wrapping the content in a container with limited width */}
       <div className="max-w-2xl mx-auto">
         <h1 className="text-4xl text-black font-bold">
@@ -12,8 +12,8 @@ const Hero = () => {
           TrustArmor AI enhances your online safety by detecting fraudulent links and verifying image sources. Stay protected from scams and misinformation while browsing, ensuring a secure and trustworthy internet experience.
         </p>
         <div className="mt-6 flex flex-col space-y-4 md:flex-row md:space-x-4 md:space-y-0 justify-center">
-          <button className="bg-purple-600 rounded text-white flex items-center justify-center px-8 w-48 h-12 md:h-14">
-            Book A Demo
+        <button className="bg-purple-600 rounded text-white flex items-center justify-center px-6 py-2 md:py-3 w-full md:w-48 transition duration-300 ease-in-out hover:bg-purple-700">
+        Use It Now!
           </button>
         </div>
       </div>

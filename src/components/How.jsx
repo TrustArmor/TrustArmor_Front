@@ -2,7 +2,7 @@ import React from 'react';
 
 const How = () => {
   return (
-    <section className="text-center p-10 bg-dark text-white">
+    <section id="How_it_works" className="text-center p-10 bg-dark text-white">
       {/* Wrapping the content in a container with limited width */}
       <div className="max-w-2xl mx-auto">
         <h1 className="text-4xl text-black font-bold">How It Works!</h1>
